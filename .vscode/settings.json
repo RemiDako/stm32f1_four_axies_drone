@@ -1,0 +1,3 @@
+{
+    "terminal.integrated.defaultProfile.windows": "msys2-mingw64", // 若希望为默认终端可以加入这一句
+}
